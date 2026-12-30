@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="fs-bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="52%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="fs-sheen" x1="0" y1="0" x2="64" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fs-check" x1="21" y1="22" x2="46" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#A5F3FC"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#fs-bg)"/>
+  <rect x="3" y="3" width="58" height="58" rx="15" stroke="url(#fs-sheen)" stroke-width="1.5"/>
+  <!-- Outer geometric verification shield -->
+  <path d="M32 12.5L47.5 19.2V31.4C47.5 41.2 40.9 48.9 32 52C23.1 48.9 16.5 41.2 16.5 31.4V19.2L32 12.5Z" fill="#0B1220" fill-opacity="0.28" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Subtle inner prism facet -->
+  <path d="M32 15.8L44.2 21.1V31.2C44.2 38.8 39.2 45.2 32 48.1V15.8Z" fill="#FFFFFF" fill-opacity="0.08"/>
+  <!-- Precision checkmark -->
+  <path d="M24.2 31.8L29.4 37.2L40.4 25.6" stroke="url(#fs-check)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Verification node dot -->
+  <circle cx="46.5" cy="17.5" r="3.2" fill="#67E8F9"/>
+  <circle cx="46.5" cy="17.5" r="1.4" fill="#FFFFFF"/>
+</svg>
